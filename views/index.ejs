@@ -13,13 +13,7 @@
 <meta name="robots" content="index, follow">
 <meta name="googlebot" content="index, follow">
 </head>
-<body>
-<div id="DeprecationBanner">
-    <div class="deprecation-inner">
-        <button id="DeprecationClose" onclick="this.closest('#DeprecationBanner').style.display='none'; localStorage.setItem('deprecation_banner_closed','1')" aria-label="Close">✕</button>
-        <span><strong>whois.mrrobot.app</strong> will be shutting down. To keep using <code>/whois</code>, <a href="https://docs.mrrobot.app/en/whoismrrobotapp" target="_blank" rel="noopener">read more</a>.</span>
-    </div>
-</div>
+<body class="page-center">
 <div id="ConnectionState" class="hidden">
     You are offline.
 </div>
@@ -44,22 +38,13 @@
                 <a class="notice-btn" href="https://mrrobot.app/add" target="_blank" rel="noopener">Use Mr. Robøt</a>
             </div>
             <div class="footer">
-                <div>
-                 <a href="https://mrrobot.app/add" target="_blank" rel="noopener">Use the bot directly</a>
-                    — <a href="https://www.buymeacoffee.com/thomasbnt/?via=thomasbnt" target="_blank" rel="noopener">Donate</a>
-                — Not affiliated with Discord Inc.
-                </div>
+                <div style="font-size: 0.85rem; opacity: 0.8;">Not affiliated with Discord Inc.</div>
             </div>
         </div>
     </div>
 </div>
 <%- include("./partials/loader.ejs") %>
 <%- include("./partials/footer.ejs") %>
-<script>
-  if (localStorage.getItem('deprecation_banner_closed') === '1') {
-    document.getElementById('DeprecationBanner').style.display = 'none';
-  }
-</script>
 <script type="text/javascript">
   var _paq = window._paq = window._paq || [];
   _paq.push(["setCookieDomain", "*.whois.mrrobot.app"]);

@@ -197,18 +197,6 @@ h3 {
 	display: flex;
 }
 
-#installContainer {
-	position: fixed;
-	bottom: 0;
-	right: 0;
-	margin: 1rem 2rem;
-	cursor: pointer;
-}
-
-#installContainer > #InstallPWA > img {
-	width: 3rem;
-}
-
 .footer, .home_link {
 	display: flex;
 	align-items: center;
@@ -468,4 +456,22 @@ form {
 	background-color: #e9ebff;
 	color: var(--dark-blurple);
 	transform: translateY(-2px);
+}
+
+/* Vertically and horizontally centered page */
+.page-center .ctner {
+	min-height: 100vh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	margin-top: 0;
+}
+
+.page-center .row {
+	width: 100%;
+}
+
+.page-center .title,
+.page-center .footer {
+	text-align: center;
 }
