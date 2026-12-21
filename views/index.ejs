@@ -35,18 +35,14 @@
                     </a>
                 </h2>
             </div>
-            <form method="POST" action="/whois">
-                <label for="userid" class="usr_title">User ID</label>
-                <input type="text" id="userid" name="user"
-                       autocomplete="off" placeholder="Enter the user ID. Example : 308655472452304896"
-                       autofocus required>
-                <% if (error) { %>
-                    <div class="alert alert-danger">
-                        <%= error %>
-                    </div>
-                <% } %>
-                <button type="submit" class="btn_blurple">Get informations</button>
-            </form>
+            <div class="notice">
+                <h3 class="notice-title">Lookups are no longer available</h3>
+                <p>
+                    This website no longer looks up Discord users.<br>
+                    Use the <strong>Mr. Robøt</strong> bot and its <code>/whois</code> command instead.
+                </p>
+                <a class="notice-btn" href="https://mrrobot.app/add" target="_blank" rel="noopener">Use Mr. Robøt</a>
+            </div>
             <div class="footer">
                 <div>
                  <a href="https://mrrobot.app/add" target="_blank" rel="noopener">Use the bot directly</a>
